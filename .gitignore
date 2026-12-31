@@ -1,0 +1,22 @@
+# Participant recordings
+*.edf
+*.EDF
+*.bdf
+*.fif
+
+# Results and logs
+*.xlsx
+*.csv
+*.pkl
+*.log
+eeg_run_log.txt
+results/
+stats/
+sample_data/
+block_reports/
+
+# Python
+__pycache__/
+*.pyc
+.pytest_cache/
+.venv/
